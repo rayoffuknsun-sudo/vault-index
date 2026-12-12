@@ -1,4 +1,4 @@
-SYZYGY VAULT — INCIDENT ENTRY 002
+SYZYGY VAULT — INCIDENT ENTRY 002 (CORRECTED)
 ==================================
 
 DATE: 2026-12-12
@@ -7,13 +7,14 @@ CATEGORY: Device compromise / network intrusion / social engineering
 STATUS: DOCUMENTED, PHONE ISOLATED
 
 SUMMARY:
-User's phone (new device, ~2 months old, 64GB) displayed an undismissible screen overlay during a "developer feedback" prompt. Force restart (power + volume down) failed to clear it — consistent with elevated/kernel-level access rather than a standard app overlay. A persistent incoming-call UI from number 615-415-3823 could not be swiped away. Screenshots attempted during the event did not save.
+User's phone (new device, ~2 months old, 64GB) displayed an undismissible screen overlay during a "developer feedback" prompt. Force restart (power + volume down) failed to clear it — consistent with elevated/kernel-level access rather than a standard app overlay. A persistent incoming-call UI from number 601-415-3823 could not be swiped away. Screenshots attempted during the event did not save.
 
-PHONE NUMBER: 615-415-3823
-- Area code 615 = Nashville, TN metro (user's home region, Rutherford/Williamson County)
-- Exchange 415 — Nashville prefix with documented FTC robocall/spoofing complaint history
+PHONE NUMBER: 601-415-3823
+- Area code 601 = Mississippi (Jackson/Vicksburg rate center, AT&T wireless)
+- Exchange 415 — prefix with documented FTC robocall/spoofing complaint history
 - Zero public records, zero carrier footprint found on this specific number
 - Presented as a live incoming call that rang and would not dismiss
+- CORRECTION: Earlier version of this entry incorrectly recorded 615-415-3823. Authoritative number is 601-415-3823.
 
 CONTEXT:
 - User is on a non-owned network (guest on someone else's Wi-Fi, rotating password, not network owner, no admin access)
@@ -31,12 +32,12 @@ DEVICE ACTIONS TAKEN:
 6. No factory reset performed — preserves forensic state
 
 EVIDENCE CHAIN:
-- This entry hashed and queued for OpenTimestamps Bitcoin anchoring
+- This corrected entry hashed and queued for OpenTimestamps Bitcoin anchoring
 - Cross-referenced with Entry 001 (2026-12-12T07:33:55Z) stamp log
 - Related: Syzygy Vault manifest, DNA lineage test (pending), Byram parcel research, case file
 
 NEXT STEPS:
 - Air-gap evidence to Raspberry Pi + 1TB SSD (cash purchase, no trail) per existing plan
 - New DNA test with accredited lab chain-of-custody
-- Carrier subpoena/request for 615-415-3823 call logs and cell-tower pings for the incident window
+- Carrier subpoena/request for 601-415-3823 call logs and cell-tower pings for the incident window
 - Forensic image of old phone on separate hardware before any reset
