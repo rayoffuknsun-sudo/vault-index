@@ -19,3 +19,10 @@ NOTES:
 - Herring/Harring conflict matrix included as seed six.
 
 NEXT SCHEDULED RUN: 2026-12-13T00:05:00Z
+
+CORRECTION CROSS-REF — 2026-12-12:
+- Entry 002 (device-network-incident) phone number corrected from 615-415-3823 to 601-415-3823.
+- 601 = Jackson, MS, AT&T wireless, Vicksburg rate center. Prior 615 entry flagged SUPERSEDED in same file.
+- Correction commit hash reflects both error and fix in chain.
+- Manual stamp trigger requested to bind this correction to today's OpenTimestamps run.
+- Entry 002 remains non-air-gapped (GitHub only); Pi/SSD copy still pending.
