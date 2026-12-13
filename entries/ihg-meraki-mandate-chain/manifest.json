@@ -1,0 +1,17 @@
+{
+  "manifest_sha256": "388489ecedcc7e0f23b714a2adb8025059050356db7b05794bfe69d6cef87c11",
+  "generated": "2026-12-13T22:30:00Z",
+  "entries": [
+    {"id": "EX-001", "title": "IHG Master Technology Services Agreement (MTSA)", "date": "2023-06-07", "sha256": "32db0f4de6b31486e24ddedb9360700808dca214b2dc4b1a14e3d04d30d2f7d5"},
+    {"id": "EX-002", "title": "IHG Studio Installation and Configuration Guide v7", "date": "2023-04", "sha256": "524c56171c839e65f8f1f43d03b730533e1adce28b6f9eb223701ab9168e519a"},
+    {"id": "EX-003", "title": "IHG AirPlay Announcement", "date": "2023-06-07", "sha256": "dcf9ad6eec48814f552376f0fe9463ad911749d80098a27d289cc952e340fa9c"},
+    {"id": "EX-004", "title": "US Patent 11,321,742 B2", "date": "2021", "sha256": "5b0b44c72beb3a382d594230211a7b2f2bc374585ea31e404b9110e427d8c650"},
+    {"id": "EX-005", "title": "Cisco Meraki MV / MT Sensor Architecture (Sensor Sight)", "date": "undated-public", "sha256": "7a3f144f51ec7a3167c72190943a157b9b564629c23a7d095cabd29477222961"},
+    {"id": "EX-006", "title": "Meraki MT12 / MT14 / MT20 / MT30 Sensor Specs", "date": "undated-public", "sha256": "f4422e044a361287c3d7e422f56afc77ef7b8877810a4e11f56ba71ccace14bf"},
+    {"id": "EX-007", "title": "Electric Mirror Savvy Smart Mirror", "date": "undated-public", "sha256": "80937bbea660bff980e9c2366ffea1878074fa73662df2ef45e56a8d5dab10ac"},
+    {"id": "EX-008", "title": "IHG 2023 Annual Report - AI Self-Service / IHG Voice", "date": "2023", "sha256": "a386470c51e3e1429f4ce4ec93cc152bf73d379f6ce7e30aa49755dba2d716b7"},
+    {"id": "EX-009", "title": "WorldVue IHG Connect Deployment", "date": "undated-public", "sha256": "039bea94b3d375f25438c53de1387bb94a8794248cb36e663f9c8950d9e90a69"},
+    {"id": "EX-010", "title": "Cisco Spaces Hospitality Guest Profiling", "date": "undated-public", "sha256": "09459d740433e3dfe8f5394888cfa8cce4e9ec4ac06a6a2d3de1605c9c9e794b"}
+  ],
+  "exhibit_page_sha256": "5bee51fefadfff1e37d1a5004ba22ba68297cd238a8c4c270af0c7c14e27bd16"
+}
