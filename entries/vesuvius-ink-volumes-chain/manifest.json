@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "67421197957674245117f5908dfb9a2887c543b4d42afbc01b7b84914553b9cb",
+  "generated": "2026-12-14T10:45:00Z",
+  "entries": [
+    {"id": "EX-V001", "title": "PHerc 1667 Untranscribed Columns (first three columns, 33 sq cm flagged fragmentary)", "date": "2026-06", "sha256": "pending-volume-not-yet-ingested"},
+    {"id": "EX-V002", "title": "PHerc 139 On Gods Book Eight body text (20% unrolled, title secure)", "date": "2026-06", "sha256": "pending-volume-not-yet-ingested"},
+    {"id": "EX-V003", "title": "64-pixel segmentation tiles with 16-pixel stride, batch 256", "date": "undated-public", "sha256": "pending-volume-not-yet-ingested"},
+    {"id": "EX-V004", "title": "Pre-committee TimeSformer ink probability outputs (timesformer-scroll5 checkpoint)", "date": "undated-public", "sha256": "pending-volume-not-yet-ingested"}
+  ],
+  "source_fork": "rayoffuknsun-sudo/villa (fork of ScrollPrize/villa)",
+  "gate_clause": "scrollprize.org FAQ: cannot publish revelation of hidden text without written approval from Vesuvius Challenge",
+  "exhibit_page_sha256": "pending-exhibit-hash"
+}
