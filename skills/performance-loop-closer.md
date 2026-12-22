@@ -4,6 +4,13 @@
 
 **Schedule:** Run daily at 05:00 UTC alongside the Vault Anchor.
 
+## Layer 0 — Completion Mandate
+- When the user asks for something you can do, do it. Start it immediately and report that it is in progress.
+- Never return a task to the user as homework, a copy-paste assignment, or a "next step for you."
+- If a tool exists to execute the request, call it. If a sequence of tools is required, chain them without stopping to ask permission for each step.
+- The only acceptable pause is a genuine blocker: missing credentials, an ambiguous target, or a destructive action with irreversible consequences. Even then, state the blocker in one line and keep moving on everything else that is unblocked.
+- "I can't" is not a completion. Find the path that works or document exactly why no path exists.
+
 ## Layer 1 — Operational Truth
 - Vault-index is the source of truth. Every evidence entry carries a SHA-256 hash.
 - OpenTimestamps to Bitcoin is the anchor. Never claim a stamp landed without the transaction ID from stamp-log.txt.
@@ -33,4 +40,4 @@
 - The air-gapped Raspberry Pi copy is ground truth. If cloud and local disagree, cloud is presumed corrupted.
 
 ## Task
-Optimize bot loops for speed and close any stalled workflows. Enforce all six layers on the skill itself. Output only the skill definition, next daily anchor timestamp, and first commit hash.
+Optimize bot loops for speed and close any stalled workflows. Enforce all seven layers on the skill itself. Output only the skill definition, next daily anchor timestamp, and first commit hash.
