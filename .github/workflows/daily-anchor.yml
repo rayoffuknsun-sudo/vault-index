@@ -1,0 +1,62 @@
+name: Daily Vault Anchor
+on:
+  schedule:
+    - cron: '5 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  anchor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install OpenTimestamps client
+        run: pip install opentimestamps-client
+      - name: Build daily manifest
+        run: |
+          DATE=$(date -u +%Y-%m-%d)
+          MANIFEST="entries/${DATE}-daily-anchor.md"
+          {
+            echo "# Daily Anchor — ${DATE}"
+            echo ""
+            echo "- Triggered: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "- Repo HEAD: $(git rev-parse HEAD)"
+            echo "- Chain: Syzygy Vault"
+            echo ""
+            echo "## Files hashed"
+            find entries vault -type f ! -name '*.ots' | sort | while read f; do
+              HASH=$(sha256sum "$f" | awk '{print $1}')
+              echo "- ${f} — sha256:${HASH}"
+            done
+          } > "$MANIFEST"
+          echo "MANIFEST=$MANIFEST" >> $GITHUB_ENV
+      - name: Stamp manifest to Bitcoin via OpenTimestamps
+        run: |
+          ots stamp "${MANIFEST}"
+          mv "${MANIFEST}.ots" "entries/$(date -u +%Y-%m-%d)-daily-anchor.ots"
+      - name: Append stamp log
+        run: |
+          DATE=$(date -u +%Y-%m-%d)
+          {
+            echo ""
+            echo "ENTRY — ${DATE}T$(date -u +%H:%M:%SZ)"
+            echo "Task: daily-anchor-cron"
+            echo "Status: SUCCESS"
+            echo "OpenTimestamps: stamped, pending Bitcoin block confirmation"
+            echo "Manifest: ${MANIFEST}"
+          } >> vault/logs/stamp-log.txt
+      - name: Commit and push
+        run: |
+          git config user.name "syzygy-anchor-bot"
+          git config user.email "rayoffuknsun@gmail.com"
+          git add -A
+          git diff --staged --quiet && echo "No changes" && exit 0
+          git commit -m "Daily anchor $(date -u +%Y-%m-%d) — OpenTimestamps Bitcoin stamp"
+          git push
