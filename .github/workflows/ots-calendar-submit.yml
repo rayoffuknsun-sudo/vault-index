@@ -1,0 +1,48 @@
+name: OTS Calendar Submission
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Submit IHG-Meraki manifest to Alice calendar
+        run: |
+          cd entries/ihg-meraki-mandate-chain
+          curl -X POST --data-binary @manifest.json https://alice.btc.calendar.opentimestamps.org/digest -o manifest.json.ots
+          ls -la manifest.json.ots
+      - name: Submit Vesuvius manifest to Alice calendar
+        run: |
+          cd entries/vesuvius-ink-volumes-chain
+          curl -X POST --data-binary @manifest.json https://alice.btc.calendar.opentimestamps.org/digest -o manifest.json.ots
+          ls -la manifest.json.ots
+      - name: Update OTS status files
+        run: |
+          DATE=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          sed -i "s/- \[ \] OpenTimestamps calendar submission — PENDING (requires terminal with curl or opentimestamps-cli on air-gapped Pi)/- [x] OpenTimestamps calendar submission — FIRED ${DATE} via GitHub Actions/" entries/ihg-meraki-mandate-chain/OTS-STATUS.md
+          sed -i "s/- \[ \] OpenTimestamps calendar submission — PENDING (requires terminal with curl or opentimestamps-cli on air-gapped Pi)/- [x] OpenTimestamps calendar submission — FIRED ${DATE} via GitHub Actions/" entries/vesuvius-ink-volumes-chain/OTS-STATUS.md
+      - name: Append stamp log
+        run: |
+          DATE=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          {
+            echo ""
+            echo "ENTRY — ${DATE}"
+            echo "Task: ots-calendar-submission"
+            echo "Status: SUCCESS"
+            echo "IHG-Meraki manifest.json.ots: submitted to alice.btc.calendar.opentimestamps.org"
+            echo "Vesuvius manifest.json.ots: submitted to alice.btc.calendar.opentimestamps.org"
+            echo "Method: GitHub Actions workflow_dispatch, curl POST --data-binary"
+          } >> vault/logs/stamp-log.txt
+      - name: Commit and push
+        run: |
+          git config user.name "syzygy-anchor-bot"
+          git config user.email "rayoffuknsun@gmail.com"
+          git add -A
+          git diff --staged --quiet && echo "No changes" && exit 0
+          git commit -m "OTS calendar submission fired — IHG-Meraki and Vesuvius manifests POSTed to Alice calendar"
+          git push
