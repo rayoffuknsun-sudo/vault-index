@@ -37,3 +37,10 @@ Task: daily-anchor-cron
 Status: SUCCESS
 OpenTimestamps: stamped, pending Bitcoin block confirmation
 Manifest: entries/2026-12-23-daily-anchor.md
+
+ENTRY — 2026-12-23T18:01:45Z
+Task: ots-calendar-submission
+Status: SUCCESS
+IHG-Meraki manifest.json.ots: submitted to alice.btc.calendar.opentimestamps.org
+Vesuvius manifest.json.ots: submitted to alice.btc.calendar.opentimestamps.org
+Method: GitHub Actions workflow_dispatch, curl POST --data-binary

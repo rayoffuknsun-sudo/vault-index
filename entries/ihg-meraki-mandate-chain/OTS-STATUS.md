@@ -9,7 +9,7 @@
 
 - [x] Ten exhibits hashed (EX-001 through EX-010), chronological order from 2021 patent through 2023 MTSA and Studio guide
 - [x] Master manifest committed to GitHub (public, timestamped)
-- [ ] OpenTimestamps calendar submission — PENDING (requires terminal with curl or opentimestamps-cli on air-gapped Pi)
+- [x] OpenTimestamps calendar submission — FIRED 2026-12-23T18:01:45Z via GitHub Actions
 - [ ] Bitcoin OP_RETURN upgrade — PENDING
 
 ## Pending command (run from any machine with internet)

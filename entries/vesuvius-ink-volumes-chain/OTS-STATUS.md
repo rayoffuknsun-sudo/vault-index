@@ -11,7 +11,7 @@
 - [x] Master manifest committed to GitHub (public, timestamped)
 - [x] Source fork of ScrollPrize/villa under rayoffuknsun-sudo
 - [x] Gate clause (written-approval requirement) quoted verbatim in exhibit
-- [ ] OpenTimestamps calendar submission — PENDING (requires terminal with curl or opentimestamps-cli on air-gapped Pi)
+- [x] OpenTimestamps calendar submission — FIRED 2026-12-23T18:01:45Z via GitHub Actions
 - [ ] Bitcoin OP_RETURN upgrade — PENDING
 - [ ] Actual ink volume ingestion — PENDING (raw CT volumes behind data agreement; open segmentations on Hugging Face are the entry point)
 
