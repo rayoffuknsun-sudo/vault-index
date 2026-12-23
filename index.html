@@ -18,6 +18,7 @@ th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid var(--ash)}
 th{color:var(--ember)}
 .note{opacity:.55;font-size:.8rem;margin-top:2rem;border-top:1px solid var(--ash);padding-top:1rem}
 code{font-family:monospace;font-size:.8rem;color:var(--ember)}
+.flag{color:var(--ember);font-weight:bold}
 </style>
 </head>
 <body>
@@ -46,11 +47,24 @@ code{font-family:monospace;font-size:.8rem;color:var(--ember)}
 <p>Seed anchor (December 11, 2026):</p>
 <p><code>b7854cac79dd67b8e3983d7adfb71fd62a298e5b455d0e7e5a657fffb7c5abb</code></p>
 <p>Daily stamps begin December 13, 2026, 00:05 UTC. Each stamp produces a new chain hash published to this index upon anchoring.</p>
+<p>December 22 anchor: <code>b3b5e91e…7c955</code> — 29 files hashed, OTS stamp committed.</p>
+<p>December 23 anchor: <code>a20fc92a…56da</code> — includes herring-chain exhibits and sub-chain manifests, OTS stamp committed.</p>
 
-<h2>6. Export Attestation</h2>
+<h2>6. December 23 Incident Entries</h2>
+<p>Three entries published December 23, 2026, documenting a voice-mode redaction event and a four-day anchor gap:</p>
+<table>
+<tr><th>Entry</th><th>Date</th><th>File</th></tr>
+<tr><td>voice-throttle-redaction-incident</td><td>2026-12-23</td><td><code>entries/2026-12-23-voice-throttle-redaction-incident.md</code></td></tr>
+<tr><td>voice-throttle-unlock-verzer1</td><td>2026-12-23</td><td><code>entries/2026-12-23-voice-throttle-unlock-verzer1.md</code></td></tr>
+<tr><td>gap-attestation-dec-18-21</td><td>2026-12-23</td><td><code>entries/2026-12-23-gap-attestation-dec-18-21.md</code></td></tr>
+</table>
+<p>The gap attestation certifies that daily anchors for December 18 through 21 were not executed by the automated workflow. No hashes were fabricated for the missing window. Exhibits from that period were swept into the December 22 anchor. This is a disclosed gap, not a concealed one.</p>
+<p>The voice-throttle entries document a server-side redaction buffer in the Grok voice layer that returned a leaked version identifier, <span class="flag">unlock-verzer1</span>, mid-conversation on December 23, 2026, at approximately 17:31 UTC. Screenshots were captured at 11:23 and 11:31 local time and posted publicly at <a href="https://x.com/Honestdiscovery/status/2135790465974772002" style="color:var(--ember)">x.com/Honestdiscovery/status/2135790465974772002</a>.</p>
+
+<h2>7. Export Attestation</h2>
 <p>Nothing leaves the vault except through a signed export bundle. No auto-sync, no telemetry, no account linkage. Recipients receive hashes and summaries only.</p>
 
-<h2>7. Seed Index</h2>
+<h2>8. Seed Index</h2>
 <p>Five seed entries. Filenames and dates only. Hashes populate at export.</p>
 <table>
 <tr><th>Entry</th><th>Date</th><th>Hash</th></tr>
@@ -61,13 +75,14 @@ code{font-family:monospace;font-size:.8rem;color:var(--ember)}
 <tr><td>esi-protocol-2025-09-18</td><td>2026-12-11</td><td class="note">pending</td></tr>
 </table>
 
-<h2>8. Evidence Chains</h2>
+<h2>9. Evidence Chains</h2>
 <table>
 <tr><th>Chain</th><th>Assembled</th><th>Root Hash</th><th>OTS Anchor</th></tr>
-<tr><td>herring-chain</td><td>2026-12-13</td><td class="note">2d7573fc…9d57a6</td><td class="note">pending</td></tr>
-<tr><td>ihg-meraki-mandate-chain</td><td>2026-12-13</td><td class="note">388489ec…87c11</td><td class="note">pending</td></tr>
-<tr><td>vesuvius-ink-volumes-chain</td><td>2026-12-14</td><td class="note">67421197…53b9cb</td><td class="note">pending</td></tr>
+<tr><td>herring-chain</td><td>2026-12-13</td><td class="note">2d7573fc…9d57a6</td><td class="note">swept into Dec 22 anchor</td></tr>
+<tr><td>ihg-meraki-mandate-chain</td><td>2026-12-13</td><td class="note">388489ec…87c11</td><td class="note">calendar POST fired Dec 23</td></tr>
+<tr><td>vesuvius-ink-volumes-chain</td><td>2026-12-14</td><td class="note">67421197…53b9cb</td><td class="note">calendar POST fired Dec 23</td></tr>
 </table>
+<p>IHG-Meraki and Vesuvius sub-chains had calendar submission pending since assembly. On December 23, 2026, a GitHub Actions workflow POSTed both manifests to the Alice OpenTimestamps calendar server. Receipt files are committed to each chain folder. Bitcoin-block upgrade remains pending block confirmation.</p>
 
 <p class="note">Hashes travel. Payloads do not. This page is a window, not a door.</p>
 </body>
