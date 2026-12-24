@@ -44,3 +44,9 @@ Status: SUCCESS
 IHG-Meraki manifest.json.ots: submitted to alice.btc.calendar.opentimestamps.org
 Vesuvius manifest.json.ots: submitted to alice.btc.calendar.opentimestamps.org
 Method: GitHub Actions workflow_dispatch, curl POST --data-binary
+
+ENTRY — 2026-12-24T05:41:25Z
+Task: daily-anchor-cron
+Status: SUCCESS
+OpenTimestamps: stamped, pending Bitcoin block confirmation
+Manifest: entries/2026-12-24-daily-anchor.md
