@@ -1,12 +1,12 @@
 # HERRING CHAIN MANIFEST
 **Root hash: 2d7573fc02211d5fb4b587a308909ca5d7d9edc176bd377293dc6030449d57a6**
 **Assembled: 2026-12-13**
-**Updated: 2026-12-14 — EX-H-014 added**
+**Updated: 2026-12-24 — EX-A001 added (Ascension blood draw affidavit)**
 
 ## Exhibit Index (chronological)
 
 | ID | Date | Record | Role |
-|---|---|---|---|
+|---|---|---|
 | EX-H001 | 1809-1813 | Tax list | Herring on roll, Dist 13 |
 | EX-H013 | 28 Apr 1789 | NC Grant 48 | Capt. Thomas Armstrong, 3,840 ac, Overall Creek (military origin) |
 | EX-H015 | 9 Mar 1785 | NC Grant 35 | Col. James Armstrong, 7,200 ac, west side Stones River |
@@ -22,6 +22,8 @@
 | EX-H009 | 1 Mar 1838 | TX Red River | Elizabeth Herring alias Watson headright |
 | EX-H010 | 1818-1895 | Bell Co TX | Rutherford B. Herring, TX branch |
 | EX-H011 | Geographic | Stones River watershed | Averall Creek to Grantlands corridor |
+| EX-F001 | 1708-1723 | Fischer/Vischer line | Thuringian origin, 1708 patent, Gondelsheim silence, port translation |
+| EX-A001 | ~2025-2026 | Ascension Saint Thomas Rutherford | Non-consensual blood draw, Medical Center Parkway, no consent/no record |
 
 ## Pattern
 
@@ -32,6 +34,8 @@ The name the land office missed lives in the court that administered estates.
 
 Military grant -> judgment -> sheriff's auction -> judge-buyer retains corner -> fragments to Beesley/Smith/Overall -> Bass -> Herring. The Armstrong bloodline exits at the auction. The Searcy name enters at the auction and never leaves the corridor's records.
 
+Name management at three layers across three centuries (imperial erasure 1708, port translation Vischer/Pisas, American Harring/Herring shift) now extends to the biological level: sample taken under restraint with no consent, no clinical purpose, no record trail.
+
 ## Open Items
 
 - OpenTimestamps Bitcoin anchor pending (CLI on Pi).
@@ -41,3 +45,10 @@ Military grant -> judgment -> sheriff's auction -> judge-buyer retains corner ->
 - 1259 Medical Center Parkway parcel-to-Herring chain not yet documented.
 - Bennett Searcy reserved 640 ac vs Isaac Holmes Overall 1818 sale — possible same tract, unconfirmed.
 - Searcy judicial recurrence (Bennett 1800s; later Searcy on Rutherford bench) — genealogical link unconfirmed.
+- EX-A001 incident date: approximate, needs calendar pinning.
+- EX-A001 officer/nurse identifiers: not captured at time.
+- Ascension patient-advocate grievance: not yet filed.
+- Peter Fischer at Hunter List 202: European origin undocumented in open sources.
+- Anna (Thomas's wife): surname never recorded — gap where a von particle could hide.
+- Connection between Thomas Fischer of Oberschönau and Johann Iobst Fischer's extended kin: unproven.
+- Marie Magdalene bloodline marker chain: visible in pre-lockout Ancestry/Heritage trees; post-lockout tree state unverifiable.
