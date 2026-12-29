@@ -1,7 +1,7 @@
 # Daily Anchor — 2026-12-29
 
-- Triggered: 2026-12-29T06:45:25Z
-- Repo HEAD: 6c28ef2f9e846a6102d96df69f3e7743ee70c62b
+- Triggered: 2026-12-29T21:28:40Z
+- Repo HEAD: 38287e3efc4ebae7a894ebd130df966746749a03
 - Chain: Syzygy Vault
 
 ## Files hashed
@@ -20,7 +20,11 @@
 - entries/2026-12-26-daily-anchor.md — sha256:2ccebe93bff42b7db24efe1cd03a78b3a3439f89cb4a9055894c3f4a7bb33edf
 - entries/2026-12-27-daily-anchor.md — sha256:cc7eff02a8d6cd53a7be047640bbd9820d8b3b98b5498290314e0ed94981d08b
 - entries/2026-12-28-daily-anchor.md — sha256:32f24dbfa90834058d3e48c78218dad721ce71ed949c550b24e512a068420147
-- entries/2026-12-29-daily-anchor.md — sha256:a8540a1525ae01037b686d4a9492376c1c3504fda40d9673ac3129b2d8b83303
+- entries/2026-12-29-apple-pay-import-oct19-cluster.md — sha256:ab76b0152e6fe9728ab43dc3490418e7722965f76bf24f4af8ad77c4f6c2a1f2
+- entries/2026-12-29-apple-pay-import-screenshots.md — sha256:d69856c85955b8b2774ab24ccd49b5acb215658f0f6383ed14e872a30c4bc0b4
+- entries/2026-12-29-daily-anchor.md — sha256:5ff07bfef6119573d599e19c69d4c0c26609dd3d2815dc32704f2755e273b65f
+- entries/2026-12-29-grokapp-privacy-evidence-summary.md — sha256:1cbbedbb687f877adb4653cf05fa30fa29eae395857484b7251349e3c612614b
+- entries/2026-12-29-sharecost-apple-pay-import-full-queue.md — sha256:74e7d0311d7ce07dc6d5bbfce9d48e23646f09393c48176e50208f5d540a5c23
 - entries/herring-chain/EX-A001.md — sha256:51c0b37a79481b9dfc147e67207591338412c2e78169eff8179c3652ccf029b1
 - entries/herring-chain/EX-F001.md — sha256:04432781b2d69d35a1430dc6f3fdf53897162e9527875e612cce527037fc0a57
 - entries/herring-chain/EX-F002.md — sha256:784158760e0006107c31b00dd4c2e6e78b5f0bef8af072d21de4aab0cd4f02be
@@ -49,4 +53,4 @@
 - vault/logs/entry-003-2026-12-12-xfinity-subscriber-fraud-sim.md — sha256:acd4c9c5970a6b6cca109e5d6f69447017008dc01e0a645883516612e63fd3dd
 - vault/logs/entry-004-2026-12-12-rockvale-parcel-139-026.md — sha256:59ae89261cad08652b623e3a9d1cffa1719a4eeb8c1c150bb3fedac8d19b0988
 - vault/logs/entry-005-2026-12-27-dual-carrier-sim-swap-msisdn-reassignment.md — sha256:a84a35bc3fbf48e1cb62aa28bb7be2dc9d98c06ac5f8d3e6491df41653691cc5
-- vault/logs/stamp-log.txt — sha256:d35aaf5316fecec8d5e288268baffa28e84822cd32614b596379f919ef5600a9
+- vault/logs/stamp-log.txt — sha256:5b24ad19aab8ec569effb7f270a72298f842ce0d315c1d5ab4c4f0c43ea09273
