@@ -1,0 +1,1 @@
+open('/tmp/pdf_latin1.txt').read() if False else __import__('pathlib').Path('/tmp/pdf_latin1.txt').read_text(encoding='utf-8')
